@@ -27,7 +27,7 @@ Custom firmware modification for the **BY960H Wireless CarPlay Adapter**, enabli
 | Alt Screen / CarPlay Map in Cluster | ✅ Working | Displays correctly on supported clusters |
 | Route Guidance Arrows (RGI) | ✅ Working | Turn-by-turn directions displayed on the instrument cluster |
 | Telephone Settings | ✅ Working | Call status and menus functional |
-| Track Cover Art | ✅ Working | Currently unsupported by the dongle's video/data stream |
+| Track Cover Art | ✅ Working | Supported by the dongle's video/data stream |
 
 ---
 
